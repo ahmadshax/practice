@@ -28,3 +28,22 @@ print("result1:", result1)
 
 result2 = greeting("Justin")
 print("result2:", result2)
+
+
+print("====== Keybord and default arguments ======")
+
+# Define
+
+
+def give_greet(name, age=22):
+
+    print("give_greet is executed")
+    return f"Hi {name}, you are {age} years old!"
+
+
+# Call
+result3 = give_greet(name="Justin", age=29)
+print("result3", result3)
+
+result4 = give_greet(name="John")
+print("result3", result4)
