@@ -6,7 +6,7 @@ FUNCTIONS
 (4) Scope
 '''
 
-print("====== Define and Call ======")
+print("====== Define (Parametr) and Call(Argument) ======")
 # build in function > print(), type()
 # Function - reusable block of code!
 # Instead of block {} in JAVA , PYTHON uses indentation!
