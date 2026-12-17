@@ -1,0 +1,39 @@
+'''
+OBJECTS 
+(1) What is object
+(2) Iterable objects and Range
+(3) Dictionry
+(4) Error and handling
+
+'''
+
+
+import array  # Packege
+import math   # Packege
+from math import ceil
+
+
+print("====== What is object =======")
+
+# An object has state and method properties
+# Everything is object
+
+
+# DEFINE
+print(type("Hello"))
+print(type(100))
+print(type(True))
+print(type(array))
+print(type(math))
+
+
+# Paradigm > Functional poradigma and OOP
+# OOP 4 Consepts > Abstraction | Encapsulation | Inheritance | Polomorphism
+
+
+# CALL
+result1 = math.ceil(97.8)
+print("result1:", result1)
+
+result1 = math.floor(97.8)
+print("result1:", result1)
