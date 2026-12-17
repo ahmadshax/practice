@@ -55,6 +55,9 @@ except KeyError as err:    # qanday turdagi xatoni ushlash uchun. #only keys
     print("No origin state property found:", err)
 except AttributeError as err:   # qanday turdagi xatoni ushlash uchun # method or attrabute
     print("No speed found:", err)
+
+except Exception as err:    # har qanday hato
+    print("ERROR", err)
 else:                                    # xatolik bolmasa ishlaydi
     print("Executed successfully without errors")
 finally:  # xar qanday holatda ishlaydi
