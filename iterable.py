@@ -31,3 +31,4 @@ print(f"the name {name}, hobby: {hobby} and balance:{balance}")
 del person_ob["single"]
 for key in person_ob:
     print(f"the key : {key} > value {person_ob.get(key)}")
+    print(person_ob.get("name"))
