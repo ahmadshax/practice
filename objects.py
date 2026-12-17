@@ -40,18 +40,22 @@ print("result1:", result1)
 
 
 print("==== Error handling system =====")
-car_dict = dict(name="Tayota", year=2026, electric=True)
+car_dict = dict(
+    name="Tayota",
+    year=2026,
+    electric=True
+)
 
 try:
     print("passed here")
     a = car_dict.speed
     result = car_dict["origin"]
     print(" result:", result)
-except KeyError as err:
+except KeyError as err:    # qanday turdagi xatoni ushlash uchun. #only keys
     print("No origin state property found:", err)
-except AttributeError as err:
+except AttributeError as err:   # qanday turdagi xatoni ushlash uchun # method or attrabute
     print("No speed found:", err)
-else:
+else:                                    # xatolik bolmasa ishlaydi
     print("Executed successfully without errors")
-finally:
+finally:  # xar qanday holatda ishlaydi
     print("Final closing logic")
